@@ -139,4 +139,3 @@ pesquisa:
   <a href="https://jomaserver.github.io" target="_blank"><img src="https://img.shields.io/badge/ACESSE%20O%20BLOG-jomaserver.github.io-0d1117?style=for-the-badge&logo=quarto&logoColor=3fb950&labelColor=1a4d2e" alt="Acessar Jomaserver Blog" /></a>
 </div>
 
-<img width="100%" src="
