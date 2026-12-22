@@ -27,7 +27,7 @@
       </td>
       <td align="center" valign="middle" style="border: none; max-width: 600px;">
         <p>
-          Sou estudante de <b>Biotecnologia na Universidade de Brasília (UnB)</b>. Meu foco é transformar dados brutos de DNA em conhecimento biológico útil.
+          Sou <b>Biotecnologista pela Universidade de Brasília (UnB)</b>. Meu foco é transformar dados brutos de DNA em conhecimento biológico útil.
         </p>
       </td>
       <td align="center" valign="middle" style="border: none; padding-left: 20px;">
