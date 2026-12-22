@@ -24,17 +24,20 @@
 ## Sobre
 
 ```yaml
-# ~/jomaserver $ cat profile.yml
+# ~/jomaserver \$ cat profile.yml
 nome: "João Marcelo de Souza Amaral"
 citacao: ["AMARAL, J.", "AMARAL, J.M."]
 formacao:
   graduacao: "Biotecnologia — UnB (2021–2026)"
   mestrado:  "PPG-GBM — UNICAMP"
 pesquisa:
-  - "Montagem de genomas vegetais com leituras longas"
-  - "Anotação estrutural e funcional"
-  - "Pipelines reprodutíveis em Linux / HPC"
+- "Montagem de genomas vegetais com leituras longas"
+- "Anotação estrutural e funcional"
 ```
+
+<p align="center">
+  <a href="http://lattes.cnpq.br/0602908386717555" target="_blank"><img src="https://img.shields.io/badge/Ver%20Curr%C3%ADculo%20Lattes-1a4d2e?style=for-the-badge&logo=googlescholar&logoColor=3fb950" alt="Currículo Lattes" /></a>
+</p>
 
 <p align="center">
   <img src="droso.png" width="56" alt="Drosophila" />
@@ -138,4 +141,3 @@ pesquisa:
   <p><i>"Science knows no country, because knowledge belongs to humanity."</i> — Louis Pasteur</p>
   <a href="https://jomaserver.github.io" target="_blank"><img src="https://img.shields.io/badge/ACESSE%20O%20BLOG-jomaserver.github.io-0d1117?style=for-the-badge&logo=quarto&logoColor=3fb950&labelColor=1a4d2e" alt="Acessar Jomaserver Blog" /></a>
 </div>
-
